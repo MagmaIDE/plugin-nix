@@ -1,0 +1,3 @@
+# Tree-sitter grammar source for nix
+repo = "https://github.com/nix-community/tree-sitter-nix"
+rev = "37500eb28efff87b07af3df45e37d5726429b03a"
