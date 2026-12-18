@@ -3,8 +3,6 @@
 # those capabilities when it later fires.
 
 (semantic/register-provider "nix" "treesitter")
-(semantic/register-provider "nix" "lsp")
-
 # ── Major mode ───────────────────────────────────────────────────────────────
 
 (major-mode/define "nix-mode"
@@ -16,8 +14,6 @@
             (option/set-local "indent-width" width))})
 
 # ── Formatting ───────────────────────────────────────────────────────────────
-
-(formatter/register "nix" {:command "nixpkgs-fmt" :args @[]})
 
 # ── Nix IDE commands ─────────────────────────────────────────────────────────
 
@@ -42,3 +38,5 @@
 (keymap/set "g t" "lsp-type-definition" :nix-mode)
 (keymap/set "space c c" "nix-flake-check" :nix-mode)
 (keymap/set "space c u" "nix-flake-update" :nix-mode)
+
+(dofile (string (dyn :magma/plugin-dir) "/intel.janet"))

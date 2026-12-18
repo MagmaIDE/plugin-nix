@@ -11,7 +11,6 @@
    :entry "main.janet"
    :languages ["nix"]
    :extensions {"nix" ["nix"]}
-   :lsp {"nix" {:markers ["flake.nix" "shell.nix" "default.nix"] :single-file true}}
    :toolchain {:id "nix.flake"
                :language "nix"
                :detect ["flake.nix"]

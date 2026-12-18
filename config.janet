@@ -3,7 +3,6 @@
 (option/set "nix-indent-width" "2")
 (option/set "nix-indent-style" "space")
 (option/set "nix-comment-prefix" "# ")
-(option/set "nix-lsp-command" "nil")
 (option/set "nix-lsp-init-options"
   "{\"nil\":{\"formatting\":{\"command\":[\"nixpkgs-fmt\"]},\"nix\":{\"flake\":{\"autoArchive\":true}}}}")
 
